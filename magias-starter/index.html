@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Magias 5.5 — Starter</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
+</head>
+<body>
+  <header>
+    <h1>Magias 5.5 — Starter</h1>
+    <input id="search" placeholder="Buscar magia (nome, descrição, classe...)" />
+  </header>
+  <main>
+    <section id="filters">
+      <label>Nível:
+        <select id="levelFilter">
+          <option value="">Todos</option>
+          <option value="0">Cantrip</option>
+          <option value="1">1</option>
+          <option value="2">2</option>
+          <option value="3">3</option>
+        </select>
+      </label>
+    </section>
+    <section id="results"></section>
+  </main>
+  <script src="scripts.js"></script>
+</body>
+</html>

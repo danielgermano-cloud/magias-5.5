@@ -1,0 +1,17 @@
+id: fireball
+nome: Bola de Fogo
+nivel: 3
+escola: Evocacao
+conjuradores: [Mago, Feiticeiro]
+tempo_conjuracao: 1 acao
+alcance: 45 m
+componentes: {V: true, S: true, M: "uma pequena bola de guano de morcego e enxofre"}
+duracao: Instantanea
+concentracao: false
+ritual: false
+descricao: >
+  Uma trilha brilhante sai de seu dedo apontador até um ponto que você escolher dentro do alcance e então floresce com um baixo rugido em uma explosão de chamas.
+  Cada criatura em uma esfera de 6 metros de raio centrada naquele ponto deve realizar um teste de Destreza.
+  Um alvo sofre 8d6 de dano de fogo em uma falha, ou metade do dano em um sucesso.
+fonte: "SRD 5.2.1"
+licenca: "CC-BY-4.0"
